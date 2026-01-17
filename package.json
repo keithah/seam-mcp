@@ -27,7 +27,7 @@
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.18.2",
+    "@modelcontextprotocol/sdk": "^1.25.2",
     "@smithery/sdk": "^1.6.4",
     "seam": "^1.0.0",
     "zod": "^3.25.76"
